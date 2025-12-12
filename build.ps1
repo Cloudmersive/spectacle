@@ -6,5 +6,10 @@ $env:Path     = "$py27Root;$py27Scripts;$($env:Path)"
 
 & npm pack
 Write-Host "Pack complete."
-& npm i -g .\spectaclecm-docs-1.0.7.tgz
+
+npm install -g .\spectaclecm-docs-1.0.7.tgz --override=node-sass@^9.0.0
+
+#& npm i -g .\spectaclecm-docs-1.0.7.tgz
+
+
 & spectaclecm --version

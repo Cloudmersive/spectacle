@@ -1,0 +1,3 @@
+# artefacts that should never ship
+package/
+spectaclecm-docs-*.tgz
